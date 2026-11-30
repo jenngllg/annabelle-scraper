@@ -1,13 +1,17 @@
 {
-    "name": "anna-belle-scraper",
-    "version": "1.0.0",
-    "description": "Scraper for Anna'belle Institut Planity",
-    "main": "scraper.js",
+    "name": "annabelle-scraper",
+    "version": "2.0.0",
+    "private": true,
+    "description": "Surveille les prestations de l'institut Anna'belle sur Planity et signale les changements sur Discord",
+    "type": "module",
+    "engines": {
+        "node": ">=22.12"
+    },
     "scripts": {
-        "start": "node scraper.js"
+        "start": "node src/index.js",
+        "test": "node --test"
     },
     "dependencies": {
-        "axios": "^1.7.9",
-        "puppeteer": "^23.11.1"
+        "puppeteer": "^25.19.0"
     }
 }
