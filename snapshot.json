@@ -34,17 +34,6 @@
   },
   {
     "family": "Beauté du Regard",
-    "label": "Réhaussement des cils",
-    "items": [
-      {
-        "description": "",
-        "duration": "30min",
-        "price": "50 €"
-      }
-    ]
-  },
-  {
-    "family": "Beauté du Regard",
     "label": "Rehaussement sourcils / Browlift avec epilation",
     "items": [
       {
@@ -62,6 +51,17 @@
         "description": "",
         "duration": "50min",
         "price": "58 €"
+      }
+    ]
+  },
+  {
+    "family": "Beauté du Regard",
+    "label": "Réhaussement des cils",
+    "items": [
+      {
+        "description": "",
+        "duration": "30min",
+        "price": "50 €"
       }
     ]
   },
@@ -136,12 +136,12 @@
     "label": "Modelage aux pierres chaudes",
     "items": [
       {
-        "description": "Cette technique relaxante utilise des pierres volcaniques préchauffées pour apaiser vos muscles, réduire le stress et favoriser la circulation sanguine.\n**Les Bienfaits du Soin aux Pierres Chaudes :**\n- Détente profonde et relaxation\n- Soulagement des tensions musculaires\n- Amélioration de la circulation sanguine\n- Équilibre des énergies du corps\nLaissez-vous envelopper par la chaleur apaisante des pierres et plongez dans un voyage sensoriel unique.",
+        "description": "Cette technique relaxante utilise des pierres volcaniques préchauffées pour apaiser vos muscles, réduire le stress et favoriser la circulation sanguine. **Les Bienfaits du Soin aux Pierres Chaudes :** - Détente profonde et relaxation - Soulagement des tensions musculaires - Amélioration de la circulation sanguine - Équilibre des énergies du corps Laissez-vous envelopper par la chaleur apaisante des pierres et plongez dans un voyage sensoriel unique.",
         "duration": "1h",
         "price": "90 €"
       },
       {
-        "description": "Cette technique relaxante utilise des pierres volcaniques préchauffées pour apaiser vos muscles, réduire le stress et favoriser la circulation sanguine.\n**Les Bienfaits du Soin aux Pierres Chaudes :**\n- Détente profonde et relaxation\n- Soulagement des tensions musculaires\n- Amélioration de la circulation sanguine\n- Équilibre des énergies du corps\nLaissez-vous envelopper par la chaleur apaisante des pierres et plongez dans un voyage sensoriel unique.",
+        "description": "Cette technique relaxante utilise des pierres volcaniques préchauffées pour apaiser vos muscles, réduire le stress et favoriser la circulation sanguine. **Les Bienfaits du Soin aux Pierres Chaudes :** - Détente profonde et relaxation - Soulagement des tensions musculaires - Amélioration de la circulation sanguine - Équilibre des énergies du corps Laissez-vous envelopper par la chaleur apaisante des pierres et plongez dans un voyage sensoriel unique.",
         "duration": "30min",
         "price": "50 €"
       }
@@ -210,6 +210,336 @@
         "description": "",
         "duration": "40min",
         "price": "50 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR ELLE",
+    "label": "Aisselles",
+    "items": [
+      {
+        "description": "",
+        "duration": "15min",
+        "price": "70 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR ELLE",
+    "label": "Bras entiers",
+    "items": [
+      {
+        "description": "",
+        "duration": "30min",
+        "price": "160 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR ELLE",
+    "label": "Consultation préalable à toute épilation en Lumière Pulsée - Déduite de votre prestation réalisée dans le mois",
+    "items": [
+      {
+        "description": "",
+        "duration": "30min",
+        "price": "35 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR ELLE",
+    "label": "Demi-Bras",
+    "items": [
+      {
+        "description": "",
+        "duration": "20min",
+        "price": "110 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR ELLE",
+    "label": "Demi-Jambes",
+    "items": [
+      {
+        "description": "",
+        "duration": "25min",
+        "price": "170 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR ELLE",
+    "label": "Dos",
+    "items": [
+      {
+        "description": "",
+        "duration": "30min",
+        "price": "230 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR ELLE",
+    "label": "Espace inter-sourcilier",
+    "items": [
+      {
+        "description": "",
+        "duration": "10min",
+        "price": "30 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR ELLE",
+    "label": "Fesses",
+    "items": [
+      {
+        "description": "",
+        "duration": "20min",
+        "price": "90 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR ELLE",
+    "label": "Fesses + Sillon inter fessier",
+    "items": [
+      {
+        "description": "",
+        "duration": "25min",
+        "price": "120 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR ELLE",
+    "label": "Jambes Complètes",
+    "items": [
+      {
+        "description": "",
+        "duration": "45min",
+        "price": "230 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR ELLE",
+    "label": "Ligne abdominale",
+    "items": [
+      {
+        "description": "",
+        "duration": "15min",
+        "price": "40 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR ELLE",
+    "label": "Lèvre supérieure",
+    "items": [
+      {
+        "description": "",
+        "duration": "15min",
+        "price": "45 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR ELLE",
+    "label": "Maillot Echancré",
+    "items": [
+      {
+        "description": "",
+        "duration": "20min",
+        "price": "90 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR ELLE",
+    "label": "Maillot Intégral",
+    "items": [
+      {
+        "description": "",
+        "duration": "30min",
+        "price": "150 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR ELLE",
+    "label": "Maillot Semi-Intégral",
+    "items": [
+      {
+        "description": "",
+        "duration": "25min",
+        "price": "100 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR ELLE",
+    "label": "Menton",
+    "items": [
+      {
+        "description": "",
+        "duration": "15min",
+        "price": "55 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR ELLE",
+    "label": "Sillon inter-fessier",
+    "items": [
+      {
+        "description": "",
+        "duration": "10min",
+        "price": "50 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR ELLE",
+    "label": "Torse",
+    "items": [
+      {
+        "description": "",
+        "duration": "20min",
+        "price": "70 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR LUI",
+    "label": "Aisselles",
+    "items": [
+      {
+        "description": "",
+        "duration": "15min",
+        "price": "80 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR LUI",
+    "label": "Barbe",
+    "items": [
+      {
+        "description": "",
+        "duration": "15min",
+        "price": "40 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR LUI",
+    "label": "Bas du Dos",
+    "items": [
+      {
+        "description": "",
+        "duration": "30min",
+        "price": "140 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR LUI",
+    "label": "Demi Jambes",
+    "items": [
+      {
+        "description": "",
+        "duration": "30min",
+        "price": "190 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR LUI",
+    "label": "Dos Complet",
+    "items": [
+      {
+        "description": "",
+        "duration": "35min",
+        "price": "230 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR LUI",
+    "label": "Epaules",
+    "items": [
+      {
+        "description": "",
+        "duration": "20min",
+        "price": "70 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR LUI",
+    "label": "Haut du dos",
+    "items": [
+      {
+        "description": "",
+        "duration": "30min",
+        "price": "120 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR LUI",
+    "label": "Jambes Entières",
+    "items": [
+      {
+        "description": "",
+        "duration": "40min",
+        "price": "260 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR LUI",
+    "label": "Mains",
+    "items": [
+      {
+        "description": "",
+        "duration": "15min",
+        "price": "40 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR LUI",
+    "label": "Nuque",
+    "items": [
+      {
+        "description": "",
+        "duration": "15min",
+        "price": "80 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR LUI",
+    "label": "Oreilles",
+    "items": [
+      {
+        "description": "",
+        "duration": "15min",
+        "price": "70 €"
+      }
+    ]
+  },
+  {
+    "family": "Epilation Lumière Pulsée POUR LUI",
+    "label": "Torse",
+    "items": [
+      {
+        "description": "",
+        "duration": "20min",
+        "price": "140 €"
       }
     ]
   },
@@ -445,336 +775,6 @@
     ]
   },
   {
-    "family": "Epilation Lumière Pulsée POUR ELLE",
-    "label": "Aisselles",
-    "items": [
-      {
-        "description": "",
-        "duration": "15min",
-        "price": "70 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR ELLE",
-    "label": "Bras entiers",
-    "items": [
-      {
-        "description": "",
-        "duration": "30min",
-        "price": "160 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR ELLE",
-    "label": "Consultation préalable à toute épilation en Lumière Pulsée - Déduite de votre prestation réalisée dans le mois",
-    "items": [
-      {
-        "description": "",
-        "duration": "30min",
-        "price": "35 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR ELLE",
-    "label": "Demi-Bras",
-    "items": [
-      {
-        "description": "",
-        "duration": "20min",
-        "price": "110 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR ELLE",
-    "label": "Demi-Jambes",
-    "items": [
-      {
-        "description": "",
-        "duration": "25min",
-        "price": "170 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR ELLE",
-    "label": "Dos",
-    "items": [
-      {
-        "description": "",
-        "duration": "30min",
-        "price": "230 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR ELLE",
-    "label": "Espace inter-sourcilier",
-    "items": [
-      {
-        "description": "",
-        "duration": "10min",
-        "price": "30 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR ELLE",
-    "label": "Fesses",
-    "items": [
-      {
-        "description": "",
-        "duration": "20min",
-        "price": "90 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR ELLE",
-    "label": "Fesses + Sillon inter fessier",
-    "items": [
-      {
-        "description": "",
-        "duration": "25min",
-        "price": "120 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR ELLE",
-    "label": "Jambes Complètes",
-    "items": [
-      {
-        "description": "",
-        "duration": "45min",
-        "price": "230 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR ELLE",
-    "label": "Lèvre supérieure",
-    "items": [
-      {
-        "description": "",
-        "duration": "15min",
-        "price": "45 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR ELLE",
-    "label": "Ligne abdominale",
-    "items": [
-      {
-        "description": "",
-        "duration": "15min",
-        "price": "40 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR ELLE",
-    "label": "Maillot Echancré",
-    "items": [
-      {
-        "description": "",
-        "duration": "20min",
-        "price": "90 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR ELLE",
-    "label": "Maillot Intégral",
-    "items": [
-      {
-        "description": "",
-        "duration": "30min",
-        "price": "150 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR ELLE",
-    "label": "Maillot Semi-Intégral",
-    "items": [
-      {
-        "description": "",
-        "duration": "25min",
-        "price": "100 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR ELLE",
-    "label": "Menton",
-    "items": [
-      {
-        "description": "",
-        "duration": "15min",
-        "price": "55 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR ELLE",
-    "label": "Sillon inter-fessier",
-    "items": [
-      {
-        "description": "",
-        "duration": "10min",
-        "price": "50 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR ELLE",
-    "label": "Torse",
-    "items": [
-      {
-        "description": "",
-        "duration": "20min",
-        "price": "70 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR LUI",
-    "label": "Aisselles",
-    "items": [
-      {
-        "description": "",
-        "duration": "15min",
-        "price": "80 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR LUI",
-    "label": "Barbe",
-    "items": [
-      {
-        "description": "",
-        "duration": "15min",
-        "price": "40 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR LUI",
-    "label": "Bas du Dos",
-    "items": [
-      {
-        "description": "",
-        "duration": "30min",
-        "price": "140 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR LUI",
-    "label": "Demi Jambes",
-    "items": [
-      {
-        "description": "",
-        "duration": "30min",
-        "price": "190 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR LUI",
-    "label": "Dos Complet",
-    "items": [
-      {
-        "description": "",
-        "duration": "35min",
-        "price": "230 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR LUI",
-    "label": "Epaules",
-    "items": [
-      {
-        "description": "",
-        "duration": "20min",
-        "price": "70 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR LUI",
-    "label": "Haut du dos",
-    "items": [
-      {
-        "description": "",
-        "duration": "30min",
-        "price": "120 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR LUI",
-    "label": "Jambes Entières",
-    "items": [
-      {
-        "description": "",
-        "duration": "40min",
-        "price": "260 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR LUI",
-    "label": "Mains",
-    "items": [
-      {
-        "description": "",
-        "duration": "15min",
-        "price": "40 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR LUI",
-    "label": "Nuque",
-    "items": [
-      {
-        "description": "",
-        "duration": "15min",
-        "price": "80 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR LUI",
-    "label": "Oreilles",
-    "items": [
-      {
-        "description": "",
-        "duration": "15min",
-        "price": "70 €"
-      }
-    ]
-  },
-  {
-    "family": "Epilation Lumière Pulsée POUR LUI",
-    "label": "Torse",
-    "items": [
-      {
-        "description": "",
-        "duration": "20min",
-        "price": "140 €"
-      }
-    ]
-  },
-  {
     "family": "Epilations à la cire pour Lui",
     "label": "Aisselles",
     "items": [
@@ -809,7 +809,7 @@
   },
   {
     "family": "Epilations à la cire pour Lui",
-    "label": "Forfait barbe : contour des joues + cou  la cire",
+    "label": "Forfait barbe : contour des joues + cou la cire",
     "items": [
       {
         "description": "",
@@ -944,7 +944,7 @@
     "label": "Happy Hour : entre 3 pers mini. et 6 pers max.",
     "items": [
       {
-        "description": "1 coupe de champagne offerte, planchette apéro coaching\nmaquillage entre collègues ou entre amies",
+        "description": "1 coupe de champagne offerte, planchette apéro coaching maquillage entre collègues ou entre amies",
         "duration": "1h 15min",
         "price": "40 €"
       }
@@ -955,9 +955,9 @@
     "label": "Maquillage Halloween",
     "items": [
       {
-        "description": "",
+        "description": "Nous contacter au préalable pour vérifier la faisabilité et adapter la durée nécessaire",
         "duration": "30min",
-        "price": "de15 €à30 €"
+        "price": "de15 €à50 €"
       }
     ]
   },
@@ -1073,17 +1073,6 @@
   },
   {
     "family": "Mains et Pieds",
-    "label": "Beauté des mains",
-    "items": [
-      {
-        "description": "Soin brésiilen",
-        "duration": "30min",
-        "price": "25 €"
-      }
-    ]
-  },
-  {
-    "family": "Mains et Pieds",
     "label": "Beauté des Pieds",
     "items": [
       {
@@ -1106,6 +1095,17 @@
   },
   {
     "family": "Mains et Pieds",
+    "label": "Beauté des mains",
+    "items": [
+      {
+        "description": "Soin brésiilen",
+        "duration": "30min",
+        "price": "25 €"
+      }
+    ]
+  },
+  {
+    "family": "Mains et Pieds",
     "label": "Cours de Nail Art",
     "items": [
       {
@@ -1123,6 +1123,28 @@
         "description": "",
         "duration": "35min",
         "price": "42 €"
+      }
+    ]
+  },
+  {
+    "family": "Mains et Pieds",
+    "label": "Dépose Ongles en résine ou gel (hors capsules américaines et polygel)",
+    "items": [
+      {
+        "description": "",
+        "duration": "20min",
+        "price": "20 €"
+      }
+    ]
+  },
+  {
+    "family": "Mains et Pieds",
+    "label": "Dépose Ongles en résine ou gel + soin ongles express inclus",
+    "items": [
+      {
+        "description": "",
+        "duration": "25min",
+        "price": "30 €"
       }
     ]
   },
@@ -1167,28 +1189,6 @@
         "description": "",
         "duration": "20min",
         "price": "20 €"
-      }
-    ]
-  },
-  {
-    "family": "Mains et Pieds",
-    "label": "Dépose Ongles en résine ou gel (hors capsules américaines et polygel)",
-    "items": [
-      {
-        "description": "",
-        "duration": "20min",
-        "price": "20 €"
-      }
-    ]
-  },
-  {
-    "family": "Mains et Pieds",
-    "label": "Dépose Ongles en résine ou gel + soin ongles express inclus",
-    "items": [
-      {
-        "description": "",
-        "duration": "25min",
-        "price": "30 €"
       }
     ]
   },
@@ -1282,23 +1282,23 @@
   },
   {
     "family": "Mains et Pieds",
+    "label": "Pose de Vernis Semi-permanent mains (soin des ongles express inclus)",
+    "items": [
+      {
+        "description": "",
+        "duration": "30min",
+        "price": "35 €"
+      }
+    ]
+  },
+  {
+    "family": "Mains et Pieds",
     "label": "Pose de vernis semi-permanent french pieds (soin des ongles inclus)",
     "items": [
       {
         "description": "",
         "duration": "30min",
         "price": "37 €"
-      }
-    ]
-  },
-  {
-    "family": "Mains et Pieds",
-    "label": "Pose de Vernis Semi-permanent mains  (soin des ongles express inclus)",
-    "items": [
-      {
-        "description": "",
-        "duration": "30min",
-        "price": "35 €"
       }
     ]
   },
@@ -1381,28 +1381,6 @@
   },
   {
     "family": "Mains et Pieds",
-    "label": "Soin à la paraffine Mains",
-    "items": [
-      {
-        "description": "",
-        "duration": "20min",
-        "price": "10 €"
-      }
-    ]
-  },
-  {
-    "family": "Mains et Pieds",
-    "label": "Soin à la paraffine Pieds",
-    "items": [
-      {
-        "description": "",
-        "duration": "30min",
-        "price": "15 €"
-      }
-    ]
-  },
-  {
-    "family": "Mains et Pieds",
     "label": "Soin Calluspeeling MAVEX vendu au cours d'un soin",
     "items": [
       {
@@ -1430,6 +1408,28 @@
       {
         "description": "",
         "duration": "15min",
+        "price": "15 €"
+      }
+    ]
+  },
+  {
+    "family": "Mains et Pieds",
+    "label": "Soin à la paraffine Mains",
+    "items": [
+      {
+        "description": "",
+        "duration": "20min",
+        "price": "10 €"
+      }
+    ]
+  },
+  {
+    "family": "Mains et Pieds",
+    "label": "Soin à la paraffine Pieds",
+    "items": [
+      {
+        "description": "",
+        "duration": "30min",
         "price": "15 €"
       }
     ]
@@ -1501,66 +1501,11 @@
     ]
   },
   {
-    "family": "Photo-Rajeunissement",
-    "label": "Cou",
-    "items": [
-      {
-        "description": "",
-        "duration": "30min",
-        "price": "70 €"
-      }
-    ]
-  },
-  {
-    "family": "Photo-Rajeunissement",
-    "label": "Décolleté",
-    "items": [
-      {
-        "description": "",
-        "duration": "35min",
-        "price": "80 €"
-      }
-    ]
-  },
-  {
-    "family": "Photo-Rajeunissement",
-    "label": "Visage",
-    "items": [
-      {
-        "description": "",
-        "duration": "50min",
-        "price": "120 €"
-      }
-    ]
-  },
-  {
-    "family": "Photo-Rajeunissement",
-    "label": "Visage / Cou / Décolleté",
-    "items": [
-      {
-        "description": "",
-        "duration": "45min",
-        "price": "250 €"
-      }
-    ]
-  },
-  {
-    "family": "Photo-Rajeunissement",
-    "label": "Visage + Cou",
-    "items": [
-      {
-        "description": "",
-        "duration": "1h",
-        "price": "160 €"
-      }
-    ]
-  },
-  {
     "family": "PIERCINGS",
     "label": "Changement de bijou",
     "items": [
       {
-        "description": "Offert si le percing a été réalisé à l'Institut",
+        "description": "Offert si le percing a été réalisé à l'Institut - SAUF DERMAL",
         "duration": "10min",
         "price": "6 €"
       }
@@ -1568,12 +1513,34 @@
   },
   {
     "family": "PIERCINGS",
-    "label": "PIERCING  cartilage d'oreille",
+    "label": "PIERCING cartilage d'oreille",
     "items": [
       {
         "description": "HELIX, ANTI-HELIX, CONCH, ROOK, DAITH",
         "duration": "15min",
         "price": "49 €"
+      }
+    ]
+  },
+  {
+    "family": "PIERCINGS",
+    "label": "Piercing Lobe d'oreille (1 seul)",
+    "items": [
+      {
+        "description": "",
+        "duration": "10min",
+        "price": "23 €"
+      }
+    ]
+  },
+  {
+    "family": "PIERCINGS",
+    "label": "Piercing Lobe d'oreille (les 2)",
+    "items": [
+      {
+        "description": "",
+        "duration": "10min",
+        "price": "36 €"
       }
     ]
   },
@@ -1629,28 +1596,6 @@
         "description": "",
         "duration": "15min",
         "price": "57 €"
-      }
-    ]
-  },
-  {
-    "family": "PIERCINGS",
-    "label": "Piercing Lobe d'oreille (1 seul)",
-    "items": [
-      {
-        "description": "",
-        "duration": "10min",
-        "price": "23 €"
-      }
-    ]
-  },
-  {
-    "family": "PIERCINGS",
-    "label": "Piercing Lobe d'oreille (les 2)",
-    "items": [
-      {
-        "description": "",
-        "duration": "10min",
-        "price": "36 €"
       }
     ]
   },
@@ -1744,6 +1689,17 @@
   },
   {
     "family": "PIERCINGS",
+    "label": "Piercing tragus",
+    "items": [
+      {
+        "description": "",
+        "duration": "15min",
+        "price": "49 €"
+      }
+    ]
+  },
+  {
+    "family": "PIERCINGS",
     "label": "Piercing téton (1 seul)",
     "items": [
       {
@@ -1765,13 +1721,57 @@
     ]
   },
   {
-    "family": "PIERCINGS",
-    "label": "Piercing tragus",
+    "family": "Photo-Rajeunissement",
+    "label": "Cou",
     "items": [
       {
         "description": "",
-        "duration": "15min",
-        "price": "49 €"
+        "duration": "30min",
+        "price": "70 €"
+      }
+    ]
+  },
+  {
+    "family": "Photo-Rajeunissement",
+    "label": "Décolleté",
+    "items": [
+      {
+        "description": "",
+        "duration": "35min",
+        "price": "80 €"
+      }
+    ]
+  },
+  {
+    "family": "Photo-Rajeunissement",
+    "label": "Visage",
+    "items": [
+      {
+        "description": "",
+        "duration": "50min",
+        "price": "120 €"
+      }
+    ]
+  },
+  {
+    "family": "Photo-Rajeunissement",
+    "label": "Visage + Cou",
+    "items": [
+      {
+        "description": "",
+        "duration": "1h",
+        "price": "160 €"
+      }
+    ]
+  },
+  {
+    "family": "Photo-Rajeunissement",
+    "label": "Visage / Cou / Décolleté",
+    "items": [
+      {
+        "description": "",
+        "duration": "45min",
+        "price": "250 €"
       }
     ]
   },
@@ -1813,7 +1813,7 @@
     "label": "INGRID MILLET Soin ABSOLUCAVIAR Prestige PERLE DE CAVIAR",
     "items": [
       {
-        "description": "Soin Anti-âge global\nPeaux dévitalisées - ridées - manque de fermeté (Masque Absolucaviar Cellulaire Eclat à l'Or Pur)\nRevitalise, relaxe les traits et lisse les rides, repulpe et donne de l'éclat à la peau.\nInclus : Modelage de bienvenue sur les Pieds et Modelage du dos californien, ainsi que d'un masque de paraffine chaude sur les mains, sensation de bien être immédiat\nSoin anti-stress à tous les niveaux",
+        "description": "Soin Anti-âge global Peaux dévitalisées - ridées - manque de fermeté (Masque Absolucaviar Cellulaire Eclat à l'Or Pur) Revitalise, relaxe les traits et lisse les rides, repulpe et donne de l'éclat à la peau. Inclus : Modelage de bienvenue sur les Pieds et Modelage du dos californien, ainsi que d'un masque de paraffine chaude sur les mains, sensation de bien être immédiat Soin anti-stress à tous les niveaux",
         "duration": "1h 30min",
         "price": "155 €"
       }
@@ -1824,7 +1824,7 @@
     "label": "INGRID MILLET Soin Aqua-Detox BIO-ELITA",
     "items": [
       {
-        "description": "Peaux déshydratées, teint terne, asphyxiés\nSoin hydratant-détoxifiant au charbon, traitement des comédons par vapeur, utilisation de pierre de jade \nElimination des impuretés, toxines et excès de sebum, oxygénation de la peau, restaure la barrière hydro-protectrice",
+        "description": "Peaux déshydratées, teint terne, asphyxiés Soin hydratant-détoxifiant au charbon, traitement des comédons par vapeur, utilisation de pierre de jade Elimination des impuretés, toxines et excès de sebum, oxygénation de la peau, restaure la barrière hydro-protectrice",
         "duration": "1h 15min",
         "price": "80 €"
       }
@@ -1835,7 +1835,7 @@
     "label": "INGRID MILLET Soin Aquacontrol BIO-ELITA",
     "items": [
       {
-        "description": "Toutes peaux déshydratée\nHydratation intense, repulpe la peau, revitalise et régénaire la peau.\nTraitement des comédons par vapeur, masque modelant spécifique",
+        "description": "Toutes peaux déshydratée Hydratation intense, repulpe la peau, revitalise et régénaire la peau. Traitement des comédons par vapeur, masque modelant spécifique",
         "duration": "1h 15min",
         "price": "80 €"
       }
@@ -1846,7 +1846,7 @@
     "label": "INGRID MILLET Soin Aromajeunesse SOURCE PURE",
     "items": [
       {
-        "description": "Peaux sensibles, carencées \nHydratation intense - Anti-age, redonne de l'éclat au teint, relaxe les traits et lisse les rides, douceur et confort suprême",
+        "description": "Peaux sensibles, carencées Hydratation intense - Anti-age, redonne de l'éclat au teint, relaxe les traits et lisse les rides, douceur et confort suprême",
         "duration": "1h 15min",
         "price": "85 €"
       }
@@ -1857,7 +1857,7 @@
     "label": "INGRID MILLET Soin Aromasensitive Hydratant - Apaisant SOURCE PURE",
     "items": [
       {
-        "description": "Peaux sèches, sensibles - réactives \nHydratant, apaisant\nExtraction des comédons par vapeur, modelage signature pour détendre et relaxer les muscles du visage, masque spécifique apaisant, donne un effet de fraîcheur immédiat, calme les rougeurs et les irritations",
+        "description": "Peaux sèches, sensibles - réactives Hydratant, apaisant Extraction des comédons par vapeur, modelage signature pour détendre et relaxer les muscles du visage, masque spécifique apaisant, donne un effet de fraîcheur immédiat, calme les rougeurs et les irritations",
         "duration": "1h 15min",
         "price": "80 €"
       }
@@ -1868,7 +1868,7 @@
     "label": "INGRID MILLET Soin Hydro Protect PERLE DE CAVIAR",
     "items": [
       {
-        "description": "Peaux sèches - carencées - sensibles\nHydratant, revitalisant au Caviar pour une peau plus ferme et repulpée\nLes + : vapeur / extractions des comédons - Modelage Signature du visage - Masque modelant Thalassocaviar",
+        "description": "Peaux sèches - carencées - sensibles Hydratant, revitalisant au Caviar pour une peau plus ferme et repulpée Les + : vapeur / extractions des comédons - Modelage Signature du visage - Masque modelant Thalassocaviar",
         "duration": "1h 15min",
         "price": "90 €"
       }
@@ -1879,20 +1879,9 @@
     "label": "INGRID MILLET Soin Hydro-Revitalisant PERLE DE CAVIAR",
     "items": [
       {
-        "description": "Toutes peaux dévitalisées\nHydratant, revitalisant au Caviar pour une peau plus ferme et repulpée\nLes + : Massage de bienvenue - Modelage Signature du Visage Oshibori chaud - Masque d'extrait Bio-Marin - Modelage Cryo-spoons (cuillères)",
+        "description": "Toutes peaux dévitalisées Hydratant, revitalisant au Caviar pour une peau plus ferme et repulpée Les + : Massage de bienvenue - Modelage Signature du Visage Oshibori chaud - Masque d'extrait Bio-Marin - Modelage Cryo-spoons (cuillères)",
         "duration": "1h 15min",
         "price": "110 €"
-      }
-    ]
-  },
-  {
-    "family": "Soins du Visage",
-    "label": "INGRID MILLET Soin lissant repulpant AESTHETIC",
-    "items": [
-      {
-        "description": "Peaux déshydratées, relâchement cutané\nSoin anti-ride et coup d'éclat, modelage spécifique Magic Hands pour un effet gainant et repulpant \nMoment de détente et bien être garanti",
-        "duration": "1h",
-        "price": "90 €"
       }
     ]
   },
@@ -1901,7 +1890,7 @@
     "label": "INGRID MILLET Soin Marin Revitalisant Eclat CAVIAR",
     "items": [
       {
-        "description": "Tous types de peaux, y compris sensibles\n\nRégénération cellulaire et élasticité boostée\nHydratation intense et prolongée\n\nMasque feuille coton \nOutils de soin : Cuillères Fraicheur : Ce sont des instruments de beauté qui favorisent la réjuvénation de la peau par la thérapie du froid.\n\nQuels sont les bienfaits ?\n- Réduit poches et cernes, décongestionne très rapidement le contour des yeux.\n- Détend le front, les yeux et la mâchoire\n- Resserre les pores\n- Renforce les bienfaits du sérum ou du soin en l’aidant à pénétrer dans la peau\n- Lifte et raffermit la peau pour remodeler l’ovale du visage\n- Améliore la circulation sanguine\n- Réduit les inflammations et apaise la peau (acné, rougeurs)\n- Améliore la texture de la peau\n-Favorise le drainage lymphatique et l’évacuation des toxines pour rendre au teint son éclat\nAutrement dit, le froid a un effet drainant, décongestionnant et raffermissant pour un effet tenseur immédiat de l’épiderme.",
+        "description": "Tous types de peaux, y compris sensibles Régénération cellulaire et élasticité boostée Hydratation intense et prolongée Masque feuille coton Outils de soin : Cuillères Fraicheur : Ce sont des instruments de beauté qui favorisent la réjuvénation de la peau par la thérapie du froid. Quels sont les bienfaits ? - Réduit poches et cernes, décongestionne très rapidement le contour des yeux. - Détend le front, les yeux et la mâchoire - Resserre les pores - Renforce les bienfaits du sérum ou du soin en l’aidant à pénétrer dans la peau - Lifte et raffermit la peau pour remodeler l’ovale du visage - Améliore la circulation sanguine - Réduit les inflammations et apaise la peau (acné, rougeurs) - Améliore la texture de la peau -Favorise le drainage lymphatique et l’évacuation des toxines pour rendre au teint son éclat Autrement dit, le froid a un effet drainant, décongestionnant et raffermissant pour un effet tenseur immédiat de l’épiderme.",
         "duration": "1h 15min",
         "price": "110 €"
       }
@@ -1912,7 +1901,7 @@
     "label": "INGRID MILLET Soin Masque Lissant Anti-Âge",
     "items": [
       {
-        "description": "Toutes Peaux\nRéduction visible des signes de vieillissement\nHydratation intense et durable\nAmélioration de la texture cutanée\nEffet tenseur immédiat\nRestauration de l'élasticité\nSoin compatible avec l'utilsation d'une séance de Chromothérapie\nMasque en feuille Lyocell ICE CRYSTAL pour un effet lissant visible, Hydratation intense, amélioration de la densité et de la fermeté, restaure l'élasticité de la peau\nRésultat optimisés avec l'utilsation du LED (20 minutes) pour un effet lift renforcé, peau visiblement repulpée et éclatante",
+        "description": "Toutes Peaux Réduction visible des signes de vieillissement Hydratation intense et durable Amélioration de la texture cutanée Effet tenseur immédiat Restauration de l'élasticité Soin compatible avec l'utilsation d'une séance de Chromothérapie Masque en feuille Lyocell ICE CRYSTAL pour un effet lissant visible, Hydratation intense, amélioration de la densité et de la fermeté, restaure l'élasticité de la peau Résultat optimisés avec l'utilsation du LED (20 minutes) pour un effet lift renforcé, peau visiblement repulpée et éclatante",
         "duration": "1h 30min",
         "price": "105 €"
       }
@@ -1923,7 +1912,7 @@
     "label": "INGRID MILLET Soin Perfect Eclat PERLE DE CAVIAR",
     "items": [
       {
-        "description": "Peaux ternes et dévitalisées\nRévélateur d'éclat - Anti-taches pigmentaires, lisse rides et ridules\nStimule l'oxygénation de la peau, réduit les taches hyperpigmentées, unifie le teint et donne de l'éclat.\nExtractions de comédons par vapeur si necessaire.\nInclu : Gommage et modelage des mains pour une detente absolu",
+        "description": "Peaux ternes et dévitalisées Révélateur d'éclat - Anti-taches pigmentaires, lisse rides et ridules Stimule l'oxygénation de la peau, réduit les taches hyperpigmentées, unifie le teint et donne de l'éclat. Extractions de comédons par vapeur si necessaire. Inclu : Gommage et modelage des mains pour une detente absolu",
         "duration": "1h 20min",
         "price": "100 €"
       }
@@ -1934,7 +1923,7 @@
     "label": "INGRID MILLET Soin Relax Rides CAVIARESSENCE Prestige PERLE DE CAVIAR",
     "items": [
       {
-        "description": "Peaux Dévitalisées - Ridées - Manque de fermeté\nSoin anti-rides avec effet \"botox-like\" \nMasque spécifique au collagène et caviar, serum a l'extrait BIO-Marin pour une peau hydratée en profondeur, rides et ridules lissées, relaxe les traits du visage, apporte une sensation de confort immédiat.\nMasque crème hydrorétenteur\nModelage spécifique Précizen et modelage signature qui apporte détente et bien-être.",
+        "description": "Peaux Dévitalisées - Ridées - Manque de fermeté Soin anti-rides avec effet \"botox-like\" Masque spécifique au collagène et caviar, serum a l'extrait BIO-Marin pour une peau hydratée en profondeur, rides et ridules lissées, relaxe les traits du visage, apporte une sensation de confort immédiat. Masque crème hydrorétenteur Modelage spécifique Précizen et modelage signature qui apporte détente et bien-être.",
         "duration": "1h 30min",
         "price": "135 €"
       }
@@ -1945,9 +1934,20 @@
     "label": "INGRID MILLET Soin Visible Jeunesse PERLE DE CAVIAR",
     "items": [
       {
-        "description": "Anti-Rides/Fermeté visage, cou et décolleté\nPeaux dévitalisées - Atones - Ridées\nMasque Feuille Collagène Caviar avec extrait bio-marin pour un effet tenseur, relaxe rides et ridules, revitalise et régénère la peau\nExtraction des Comédons - Modelage Signature du visage",
+        "description": "Anti-Rides/Fermeté visage, cou et décolleté Peaux dévitalisées - Atones - Ridées Masque Feuille Collagène Caviar avec extrait bio-marin pour un effet tenseur, relaxe rides et ridules, revitalise et régénère la peau Extraction des Comédons - Modelage Signature du visage",
         "duration": "1h 15min",
         "price": "105 €"
+      }
+    ]
+  },
+  {
+    "family": "Soins du Visage",
+    "label": "INGRID MILLET Soin lissant repulpant AESTHETIC",
+    "items": [
+      {
+        "description": "Peaux déshydratées, relâchement cutané Soin anti-ride et coup d'éclat, modelage spécifique Magic Hands pour un effet gainant et repulpant Moment de détente et bien être garanti",
+        "duration": "1h",
+        "price": "90 €"
       }
     ]
   },
@@ -1967,7 +1967,7 @@
     "label": "Massage Facial Japonais 60mn",
     "items": [
       {
-        "description": "Le massage du visage anti-âge par excellence (également appelé KOBIDO)\nCe soin alterne pressions, modelages, lissages, étirements, frictions, vibrations. L'effet lifting est immédiat après la séance, la peau est rebondie, le teint plus frais, l'ovale du visage redessiné",
+        "description": "Le massage du visage anti-âge par excellence (également appelé KOBIDO) Ce soin alterne pressions, modelages, lissages, étirements, frictions, vibrations. L'effet lifting est immédiat après la séance, la peau est rebondie, le teint plus frais, l'ovale du visage redessiné",
         "duration": "1h",
         "price": "75 €"
       }

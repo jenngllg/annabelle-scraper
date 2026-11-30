@@ -1,38 +1,67 @@
 name: Scrape Annabelle Institut
+
 on:
   workflow_dispatch:
   schedule:
     - cron: '0 0 * * *'
+  push:
+    branches: [develop]
+    paths: ['src/**', 'test/**', 'package*.json']
+  pull_request:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
 jobs:
-  scrape:
+  test:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v4
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
-          node-version: '20'
-      - name: Install Dependencies
-        run: npm install
-      - name: Install Puppeteer Dependencies
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y libx11-xcb1 libxcb1 libxcomposite1 libxi6 libxtst6 libnss3 libpangocairo-1.0-0
-      - name: Run Scraper
+          node-version: 24
+          cache: npm
+      - run: npm ci
+        env:
+          PUPPETEER_SKIP_DOWNLOAD: 'true'
+      - run: npm test
+
+  scrape:
+    needs: test
+    # Seulement l'exécution planifiée ou manuelle : pas à chaque push ou PR.
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Run scraper
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-        run: node scraper.js
-      - name: Commit Results
+        run: npm start
+      - name: Upload debug page on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: debug-page
+          path: debug-page.html
+          retention-days: 14
+      - name: Commit snapshot
         run: |
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git config --local user.name "github-actions[bot]"
-          git add .
-          if git status --porcelain | grep -q .; then
-            git commit -m "Add new scrape results - $(date '+%Y-%m-%d %H:%M:%S')"
-            git push
-          else
-            echo "No changes to commit"
+          if git diff --quiet -- snapshot.json; then
+            echo "Aucun changement à enregistrer"
+            exit 0
           fi
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add snapshot.json
+          git commit -m "Update snapshot - $(date -u '+%Y-%m-%d')"
+          git push
