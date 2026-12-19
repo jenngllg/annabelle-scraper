@@ -56,6 +56,17 @@
   },
   {
     "family": "Beauté du Regard",
+    "label": "Restructuration de la ligne de sourcils : 4 semaines",
+    "items": [
+      {
+        "description": "• Épilation de mise en forme / redéfinition des sourcils • Teinture pour intensifier ou combler visuellement des zones claires. La technique consiste à teindre à la fois les sourcils et la peau à l’aide de henné végétal offrant une teinte du blond foncé au châtain foncé. Le henné permet une apparence naturelle et est plus résistant que la teinture classique. De plus, étant donné qu’il s’applique sur la peau autant que les poils, l’esthéticienne peut redessiner complètement le sourcil. Le henné est donc particulièrement adapté aux personnes possédant des sourcils clairsemés.",
+        "duration": "30min",
+        "price": "35 €"
+      }
+    ]
+  },
+  {
+    "family": "Beauté du Regard",
     "label": "Réhaussement des cils",
     "items": [
       {
